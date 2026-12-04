@@ -1,4 +1,4 @@
-#AD Security Baseline Collector
+AD Security Baseline Collector
 A PowerShell tool for collecting Active Directory and Windows
 security-baseline information during authorized VAPT and security
 assessments. It produces structured assessment evidence and collection
